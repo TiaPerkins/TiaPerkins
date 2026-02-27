@@ -1,16 +1,28 @@
-## Hi there 👋
+# Tia Perkins
 
-<!--
-**TiaPerkins/TiaPerkins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS Information Technology (Software Application Development concentration) student focused on building secure, database-driven web applications.
 
-Here are some ideas to get you started:
+## Current studies
+- PHP & MySQL Web Development
+- JavaScript basics (text, variables, DOM fundamentals)
+- HTML fundamentals
+- Networking (diagrams, reporting)
+- Information Security & Database Security
+- Cybersecurity frameworks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m working on
+- PHP/MySQL practice apps (CRUD, authentication basics, forms, validation)
+- Coursework labs and technical notes for networking + security topics
+- Growing a portfolio of small, well-documented projects
+
+## Skills
+- **Languages:** PHP, SQL (MySQL), JavaScript, HTML
+- **Topics:** web app development, database design/reporting, networking fundamentals, security fundamentals
+- **Tools:** Git/GitHub, PowerShell (add others you use)
+
+## Projects
+- *Coming soon* — I’m currently organizing school projects and will be publishing them here.
+
+## Contact
+- GitHub: https://github.com/TiaPerkins
+- LinkedIn: https://www.linkedin.com/in/tiafeacher/
